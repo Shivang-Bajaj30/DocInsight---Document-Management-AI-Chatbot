@@ -4,8 +4,6 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-from sentence_transformers import SentenceTransformer
-
 from app.config import DATA_DIR, get_settings
 
 VECTOR_STORE_PATH = DATA_DIR / "vectors.pkl"
@@ -14,9 +12,10 @@ _embedder = None
 _store: dict[str, Any] | None = None
 
 
-def _get_embedder() -> SentenceTransformer:
+def _get_embedder():
     global _embedder
     if _embedder is None:
+        from sentence_transformers import SentenceTransformer
         settings = get_settings()
         _embedder = SentenceTransformer(settings.embedding_model)
     return _embedder
