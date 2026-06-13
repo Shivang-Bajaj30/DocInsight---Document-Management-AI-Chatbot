@@ -1,0 +1,16 @@
+PATIENT VISIT SUMMARY — CONFIDENTIAL
+Patient ID: PT-88421 | Date: March 8, 2024
+
+Chief Complaint: Persistent lower back pain for 3 weeks.
+
+Assessment:
+- Mild lumbar strain, no radiculopathy
+- Blood pressure: 128/82 mmHg
+- Recommended physical therapy 2x weekly for 6 weeks
+
+Medications Prescribed:
+- Ibuprofen 400mg, as needed for pain
+- Muscle relaxant: Cyclobenzaprine 5mg at bedtime
+
+Follow-up scheduled: April 5, 2024
+Provider: Dr. Sarah Chen, MD — Orthopedics

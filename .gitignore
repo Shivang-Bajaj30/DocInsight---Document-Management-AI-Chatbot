@@ -1,0 +1,75 @@
+# ==============================================================================
+# DocInsight GitIgnore Configuration
+# ==============================================================================
+
+# 1. Environment Secrets & API Keys (CRITICAL - DO NOT COMMIT)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.pem
+*.key
+
+# 2. Database & Data Storage (Ignored to prevent committing database states)
+backend/data/
+backend/db/
+*.db
+*.db-journal
+*.sqlite3
+*.pkl
+*.enc
+
+# 3. Python Virtual Environments & Packages
+.venv/
+venv/
+ENV/
+env/
+python-venv/
+dist/
+build/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# 4. Python Cache and Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+
+# 5. Node.js (Next.js) Dependencies & Builds
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.next/
+out/
+.vercel/
+tsconfig.tsbuildinfo
+
+# 6. IDEs & Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# 7. Operating System Artifacts
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini

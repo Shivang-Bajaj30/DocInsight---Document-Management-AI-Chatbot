@@ -1,0 +1,15 @@
+QUARTERLY FINANCIAL REPORT — Q3 2024
+Acme Corporation | Internal Use Only
+
+Revenue Summary
+Region          | Q2 2024    | Q3 2024    | Change
+North America   | $4.2M      | $4.8M      | +14.3%
+Europe          | $2.1M      | $2.3M      | +9.5%
+Asia Pacific    | $1.8M      | $2.0M      | +11.1%
+
+Total revenue for Q3 reached $9.1M, exceeding projections by 8%.
+Operating expenses remained flat at $6.4M.
+Net profit margin improved to 29.7%.
+
+Key Risks: Supply chain delays in APAC region may affect Q4 delivery schedules.
+Prepared by: Finance Department, October 15, 2024.

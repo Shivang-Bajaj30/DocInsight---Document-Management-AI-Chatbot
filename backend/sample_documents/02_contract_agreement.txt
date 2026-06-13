@@ -1,0 +1,21 @@
+MASTER SERVICES AGREEMENT
+
+This Agreement is entered into as of January 12, 2024, by and between
+NovaTech Solutions Inc. ("Provider") and Greenfield Industries LLC ("Client").
+
+1. SCOPE OF SERVICES
+Provider shall deliver cloud infrastructure consulting and managed services
+as described in Exhibit A attached hereto.
+
+2. TERM
+Initial term of twenty-four (24) months, automatically renewing unless
+terminated with ninety (90) days written notice.
+
+3. CONFIDENTIALITY
+Both parties agree to maintain strict confidentiality of all proprietary
+information disclosed during the term of this Agreement.
+
+4. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.

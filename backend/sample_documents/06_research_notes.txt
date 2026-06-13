@@ -1,0 +1,18 @@
+RESEARCH NOTES: Urban Heat Island Study
+City Planning Department | Draft — Not for Public Distribution
+
+Objective: Measure temperature differential between downtown core and
+suburban areas during summer peak hours.
+
+Methodology:
+- 45 sensor nodes deployed across 3 zones
+- Data collected June-August 2024, hourly readings
+- Control for cloud cover and wind speed
+
+Preliminary Findings:
+Zone A (Downtown): avg +3.8°C above regional baseline
+Zone B (Mixed Use): avg +1.9°C above baseline
+Zone C (Suburban): avg +0.4°C above baseline
+
+Recommendation: Increase tree canopy cover in Zone A by 15% over 5 years.
+Next review: Planning Commission, December 2024.

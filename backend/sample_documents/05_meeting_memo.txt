@@ -1,0 +1,21 @@
+INTERNAL MEMO
+
+To: All Engineering Staff
+From: VP Engineering, James Okonkwo
+Date: September 20, 2024
+Re: Platform Migration Timeline
+
+Team,
+
+We are proceeding with the database migration to PostgreSQL 16 during the
+maintenance window of October 5-6, 2024. All services must complete
+compatibility testing by September 30.
+
+Action Items:
+1. Run integration test suite against staging PostgreSQL instance
+2. Update connection strings in deployment configs
+3. Document rollback procedures
+
+Contact the platform team with blockers before EOD Friday.
+
+— James

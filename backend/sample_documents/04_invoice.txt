@@ -1,0 +1,20 @@
+INVOICE #INV-2024-0892
+
+Bill To: Riverside Cafe LLC
+        442 Main Street
+        Portland, OR 97201
+
+From: Fresh Supply Co.
+      Invoice Date: November 3, 2024
+      Due Date: December 3, 2024
+
+Description                    Qty    Unit Price    Amount
+Organic Coffee Beans (5lb)      10      $42.00      $420.00
+Whole Milk (gallon)             24       $4.50      $108.00
+Paper Cups (500 pack)            4      $28.00      $112.00
+
+                              Subtotal:            $640.00
+                              Tax (8.5%):           $54.40
+                              TOTAL DUE:           $694.40
+
+Payment Terms: Net 30. Please remit to accounts@freshsupply.example.
